@@ -11,6 +11,10 @@
 ###
 
 <div align="left">
+   <img src="https://icons8.com/icon/qYfwpsRXEcpc/power-bi" height="40" alt="Power BI logo"  />
+  <img width="12" />
+  <img src="https://icons8.com/icon/13654/microsoft-excel" height="40" alt="Excel logo"  />
+  <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="mysql logo"  />
