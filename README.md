@@ -1,8 +1,12 @@
 <p align="left">Hi!! I'm Chimzurum</p>
 
+#
+
 ###
 
 <p align="left">👋 Welcome!! I'm a Data Analyst with Purpose<br><br>This repository highlights my data analytics work with a focus on clarity, impact, and real world application. Here's what I bring to the table:<br><br>📊 Results Driven Analysis :Translating complex data into actionable business insights<br><br><br> 🐍 Technical Proficiency: Python (Pandas, NumPy, Matplotlib), SQL, Power BI, and Excel<br><br><br>🌍 Sustainability Background: Strong foundation in environmental data and impact driven projects<br><br><br>🧠 Problem Solver: Skilled in identifying trends, uncovering inefficiencies, and supporting data informed decisions<br><br> 📈 Effective Communication: Building intuitive dashboards and reports for technical and non technical audiences<br><br>🤝 Collaboration Ready:  Experienced working cross functionally with stakeholders in tech and sustainability spaces<br><br> Explore the projects below . Each one demonstrates a commitment to data integrity, purpose,and clarity</p>
+
+#
 
 ###
 
@@ -11,16 +15,15 @@
 ###
 
 <div align="left">
-   <img src="https://icons8.com/icon/qYfwpsRXEcpc/power-bi" height="40" alt="Power BI logo"  />
-  <img width="12" />
-  <img src="https://icons8.com/icon/13654/microsoft-excel" height="40" alt="Excel logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="mysql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40" alt="postgresql logo"  />
+  <img src="https://img.icons8.com/?size=100&id=qYfwpsRXEcpc&format=png&color=000000" height="40" alt="Power BI logo" style="padding-right:12px;" />
+  <img src="https://img.icons8.com/?size=100&id=117561&format=png&color=000000" height="40" alt="Excel logo" style="padding-right:12px;" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo" style="padding-right:12px;" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="mysql logo" style="padding-right:12px;" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40" alt="postgresql logo" />
 </div>
+
+
+#
 
 ###
 
